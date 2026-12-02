@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AvtoTop: avtomobilni ko'rish uchun ariza formasi va aloqa ma'lumotlari.">
+    <title>Aloqa — AvtoTop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header" id="yuqori">
+        <div class="container header-inner">
+            <div class="brand">
+                <p class="logo">Avto<span>Top</span></p>
+                <p class="slogan">Avtomobil tanlash — oson va qulay!</p>
+            </div>
+            <button class="menyu-tugma" id="menyu-tugma" type="button" aria-expanded="false" aria-controls="asosiy-menyu" aria-label="Menyuni ochish">
+                <span></span><span></span><span></span>
+            </button>
+            <nav aria-label="Asosiy navigatsiya">
+                <ul class="nav-list" id="asosiy-menyu">
+                    <li><a href="index.html">Bosh sahifa</a></li>
+                    <li><a href="katalog.html">Katalog</a></li>
+                    <li><a href="aloqa.html" aria-current="page">Aloqa</a></li>
+                    <li><span class="sevimli-hisob">♥ Sevimlilar: <span id="sevimli-soni">0</span></span></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="intro">
+            <h1>Aloqa va ariza</h1>
+            <p>Qiziqqan avtomobilingizni ko'rish uchun formani to'ldiring. <span class="req">*</span> belgisi majburiy maydonlarni bildiradi. Ma'lumotlar tekshiriladi, lekin hozircha serverga yuborilmaydi.</p>
+        </section>
+
+        <section id="ariza">
+            <h2>Avtomobilni ko'rish uchun ariza</h2>
+            <article class="card">
+                <form class="form" id="aloqa-forma" method="post" novalidate>
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="ism">Ism-familiya <span class="req">*</span></label>
+                            <input type="text" id="ism" name="ism" placeholder="Masalan, Aliyev Vali" autocomplete="name" data-tekshir aria-required="true" aria-describedby="ism-xato">
+                            <p class="xato" id="ism-xato"></p>
+                        </div>
+                        <div class="field">
+                            <label for="email">Elektron pochta <span class="req">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="vali@example.com" autocomplete="email" data-tekshir aria-required="true" aria-describedby="email-xato">
+                            <p class="xato" id="email-xato"></p>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="telefon">Telefon raqam <span class="req">*</span></label>
+                            <input type="tel" id="telefon" name="telefon" placeholder="+998901234567" autocomplete="tel" data-tekshir aria-required="true" aria-describedby="telefon-xato">
+                            <p class="xato" id="telefon-xato"></p>
+                        </div>
+                        <div class="field">
+                            <label for="model">Qiziqqan avtomobil <span class="req">*</span></label>
+                            <select id="model" name="model" data-tekshir aria-required="true" aria-describedby="model-xato">
+                                <option value="">Tanlang...</option>
+                                <optgroup label="Sedan">
+                                    <option value="cobalt">Chevrolet Cobalt</option>
+                                    <option value="nexia3">Chevrolet Nexia 3</option>
+                                    <option value="gentra">Chevrolet Gentra</option>
+                                    <option value="onix">Chevrolet Onix</option>
+                                    <option value="malibu2">Chevrolet Malibu 2</option>
+                                </optgroup>
+                                <optgroup label="Krossover">
+                                    <option value="tracker">Chevrolet Tracker</option>
+                                    <option value="captiva5">Chevrolet Captiva 5</option>
+                                </optgroup>
+                                <optgroup label="Xetchbek">
+                                    <option value="spark">Chevrolet Spark</option>
+                                </optgroup>
+                            </select>
+                            <p class="xato" id="model-xato"></p>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="izoh">Izoh <span class="req">*</span> <span class="small-note">(10 dan 500 tagacha belgi)</span></label>
+                        <textarea id="izoh" name="izoh" rows="4" placeholder="Masalan, avtomatik uzatmalar qutisi kerak" data-tekshir aria-required="true" aria-describedby="izoh-xato"></textarea>
+                        <p class="xato" id="izoh-xato"></p>
+                    </div>
+
+                    <div class="field">
+                        <div class="choice">
+                            <input type="checkbox" id="rozilik" name="rozilik" value="ha" data-tekshir aria-required="true" aria-describedby="rozilik-xato">
+                            <label for="rozilik">Ma'lumotlarim ariza ko'rib chiqilishi uchun ishlatilishiga roziman <span class="req">*</span></label>
+                        </div>
+                        <p class="xato" id="rozilik-xato"></p>
+                    </div>
+
+                    <p class="muvaffaqiyat" id="muvaffaqiyat" role="status" hidden></p>
+
+                    <div>
+                        <button class="btn btn-dark" type="submit">Ariza yuborish</button>
+                    </div>
+                </form>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-col">
+                <h2>AvtoTop</h2>
+                <p>Avtomobil e'lonlari haqida o'quv loyihasi.</p>
+                <p>© 2026 AvtoTop — HTML5, CSS3 va JavaScript amaliy loyiha.</p>
+            </div>
+            <div class="footer-col">
+                <h2>Aloqa</h2>
+                <p><a href="mailto:avtotop@example.com">avtotop@example.com</a></p>
+                <p><a href="tel:+998900000000">+998 90 000 00 00</a> <span class="small-note">(namunaviy raqam)</span></p>
+                <p>Urganch shahri, Xorazm viloyati</p>
+            </div>
+        </div>
+    </footer>
+
+    <a class="to-top" href="#yuqori">↑ Yuqoriga</a>
+    <script src="js/ui.js"></script>
+</body>
+</html>
