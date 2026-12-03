@@ -951,3 +951,62 @@ textarea.xato-maydon {
         flex-basis: 100%;
     }
 }
+
+/* ===== Avtomobil turlari bo'limi ===== */
+.turlar-sarlavha {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: var(--matn);
+}
+
+.turlar-sarlavha span {
+    color: #2563eb;
+}
+
+.turlar-setka {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.tur-karta {
+    background-color: var(--oq);
+    border: 1px solid var(--chegara);
+    border-radius: 10px;
+    padding: 12px 10px 14px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tur-karta:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(31, 58, 95, 0.15);
+    border-color: var(--ikkinchi);
+}
+
+.tur-karta img {
+    margin: 0 auto 8px;
+    max-height: 95px;
+    object-fit: contain;
+}
+
+.tur-karta p {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    color: var(--asosiy);
+}
+
+@media (max-width: 768px) {
+    .turlar-setka {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .turlar-setka {
+        grid-template-columns: 1fr;
+    }
+}
