@@ -1,9 +1,7 @@
-/* B1. Blok modeli: padding va border o'lchamga kiritiladi */
 *, *::before, *::after {
     box-sizing: border-box;
 }
 
-/* Asosiy ranglar palitrasi (1-amaliy ishdagi ranglar saqlangan) */
 :root {
     --asosiy: #1f3a5f;
     --ikkinchi: #2f6b8a;
@@ -15,7 +13,6 @@
     --xato: #b3261e;
 }
 
-/* Umumiy sahifa uslublari */
 html {
     scroll-behavior: smooth;
 }
@@ -32,8 +29,6 @@ body {
 [id] {
     scroll-margin-top: 110px;
 }
-
-/* B2. Konteyner: max-width + margin: 0 auto + yon padding */
 .container {
     max-width: 1000px;
     margin: 0 auto;
@@ -46,7 +41,6 @@ img {
     display: block;
 }
 
-/* Sarlavhalar */
 h1 {
     color: var(--asosiy);
     font-size: 32px;
@@ -74,7 +68,6 @@ p {
     font-size: 16px;
 }
 
-/* B5. Yopishqoq sarlavha: sticky + top + z-index */
 .site-header {
     position: sticky;
     top: 0;
@@ -83,8 +76,6 @@ p {
     color: var(--oq);
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
 }
-
-/* B8. Navigatsiya: flex, space-between, align-items, gap */
 .header-inner {
     display: flex;
     justify-content: space-between;
@@ -148,7 +139,6 @@ nav a[aria-current="page"] {
     background-color: var(--ikkinchi);
 }
 
-/* Asosiy mazmun va yon panel (aside) */
 main {
     padding-top: 24px;
     padding-bottom: 24px;
@@ -175,7 +165,6 @@ aside {
     margin-bottom: 28px;
 }
 
-/* B3. Kartalar: padding, border, border-radius, margin */
 .card {
     background-color: var(--oq);
     padding: 18px 22px;
