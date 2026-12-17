@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "id": 1,
     "nomi": "Chevrolet Spark",
@@ -7,7 +7,7 @@
     "dvigatel": "1.2 litr",
     "narx": 98000000,
     "mavjud": true,
-    "rasm": "rasmlar/spark.svg",
+    "rasm": "rasmlar/spark.jpg",
     "teglar": [
       "tejamkor",
       "shahar"
@@ -23,7 +23,7 @@
     "dvigatel": "1.5 litr",
     "narx": 105000000,
     "mavjud": true,
-    "rasm": "rasmlar/nexia3.svg",
+    "rasm": "rasmlar/nexia.jpg",
     "teglar": [
       "ishonchli",
       "tejamkor"
@@ -39,7 +39,7 @@
     "dvigatel": "1.5 litr",
     "narx": 125000000,
     "mavjud": true,
-    "rasm": "rasmlar/gentra.svg",
+    "rasm": "rasmlar/lacetti.jpg",
     "teglar": [
       "avtomat",
       "oilaviy"
@@ -55,7 +55,7 @@
     "dvigatel": "1.5 litr",
     "narx": 150000000,
     "mavjud": true,
-    "rasm": "rasmlar/cobalt.svg",
+    "rasm": "rasmlar/cobalt.jpg",
     "teglar": [
       "avtomat",
       "mashhur"
@@ -71,7 +71,7 @@
     "dvigatel": "1.2 litr",
     "narx": 175000000,
     "mavjud": true,
-    "rasm": "rasmlar/onix.svg",
+    "rasm": "rasmlar/cobalt.jpg",
     "teglar": [
       "yangi",
       "avtomat"
@@ -87,7 +87,7 @@
     "dvigatel": "1.5 litr turbo",
     "narx": 205000000,
     "mavjud": false,
-    "rasm": "rasmlar/monza.svg",
+    "rasm": "rasmlar/malibu.jpg",
     "teglar": [
       "turbo",
       "avtomat"
@@ -103,7 +103,7 @@
     "dvigatel": "1.5 litr turbo",
     "narx": 245000000,
     "mavjud": true,
-    "rasm": "rasmlar/malibu2.svg",
+    "rasm": "rasmlar/malibu.jpg",
     "teglar": [
       "premium",
       "turbo"
@@ -119,7 +119,7 @@
     "dvigatel": "1.2 litr turbo",
     "narx": 230000000,
     "mavjud": true,
-    "rasm": "rasmlar/tracker.svg",
+    "rasm": "rasmlar/trailblazer.jpg",
     "teglar": [
       "yangi",
       "turbo",
@@ -136,7 +136,7 @@
     "dvigatel": "1.5 litr turbo",
     "narx": 215000000,
     "mavjud": true,
-    "rasm": "rasmlar/captiva5.svg",
+    "rasm": "rasmlar/tahoe.jpg",
     "teglar": [
       "oilaviy",
       "keng salon"
@@ -152,7 +152,7 @@
     "dvigatel": "1.5 litr turbo",
     "narx": 290000000,
     "mavjud": false,
-    "rasm": "rasmlar/equinox.svg",
+    "rasm": "rasmlar/equinox.jpg",
     "teglar": [
       "premium",
       "avtomat"
@@ -168,7 +168,7 @@
     "dvigatel": "1.6 litr",
     "narx": 78000000,
     "mavjud": true,
-    "rasm": "rasmlar/lacetti.svg",
+    "rasm": "rasmlar/lacetti.jpg",
     "teglar": [
       "arzon",
       "mexanika"
@@ -184,7 +184,7 @@
     "dvigatel": "1.5 litr",
     "narx": 70000000,
     "mavjud": true,
-    "rasm": "rasmlar/nexia2.svg",
+    "rasm": "rasmlar/nexia.jpg",
     "teglar": [
       "arzon",
       "tejamkor"

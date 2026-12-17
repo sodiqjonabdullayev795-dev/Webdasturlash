@@ -1,4 +1,4 @@
-// 5-amaliy ish. A qism: tashqi API (Open-Meteo, kalitsiz ochiq API) bilan ishlash
+﻿// 5-amaliy ish. A qism: tashqi API (Open-Meteo, kalitsiz ochiq API) bilan ishlash
 // async/await va fetch yordamida shahar bo'yicha joriy ob-havo olinadi.
 
 const GEOKODLASH_MANZIL = "https://geocoding-api.open-meteo.com/v1/search";
@@ -147,3 +147,4 @@ obHavoForma.addEventListener("submit", (hodisa) => {
     }
     obHavoniOl(shahar);
 });
+

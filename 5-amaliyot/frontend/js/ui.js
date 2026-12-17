@@ -1,4 +1,4 @@
-// C qism. Interaktiv komponentlar: mobil menyu, sevimlilar, modal oyna, forma tekshiruvi
+﻿// C qism. Interaktiv komponentlar: mobil menyu, sevimlilar, modal oyna, forma tekshiruvi
 
 // Narxni "150 000 000 so'm" ko'rinishida chiqaradi
 function narxniFormatla(son) {
@@ -231,3 +231,4 @@ if (aloqaForma) {
     aloqaForma.addEventListener("input", jonliTekshiruv);
     aloqaForma.addEventListener("change", jonliTekshiruv);
 }
+

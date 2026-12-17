@@ -1,4 +1,4 @@
-// 5-amaliy ish. C qism: katalog endi ma'lumotlarni o'z REST API'idan (backend) oladi
+﻿// 5-amaliy ish. C qism: katalog endi ma'lumotlarni o'z REST API'idan (backend) oladi
 // Bu fayl ui.js dan keyin ulanadi (narxniFormatla, modalOchish, sevimlilar funksiyalari shu yerda).
 
 const API_MANZIL = "http://localhost:3000/api/avtomobillar";
@@ -308,3 +308,4 @@ konteyner.addEventListener("click", async (hodisa) => {
 
 // Sahifa ochilganda ro'yxatni serverdan yuklaymiz
 royxatniYukla();
+
